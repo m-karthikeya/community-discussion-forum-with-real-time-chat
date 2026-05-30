@@ -1,0 +1,22 @@
+# --- Dependencies ---
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# --- Environment Variables ---
+.env
+.env.*
+server/.env
+client/.env
+
+# --- Build Outputs ---
+dist/
+client/dist/
+build/
+
+# --- OS Generated Files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+npm-debug.log*
